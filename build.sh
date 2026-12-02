@@ -8,6 +8,7 @@
 #   ./build.sh clean    remove build artifacts
 #
 set -euo pipefail
+cd "$(dirname "$0")"
 
 SRC="EMFieldDemo.swift"
 BIN="EMFieldDemo"
